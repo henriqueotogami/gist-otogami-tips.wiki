@@ -1,2 +1,3 @@
 ### Henrique Otogami
-#### 05/02/2025
+#### Java Embedded Developer | Electrical Engineer
+#### 2025
